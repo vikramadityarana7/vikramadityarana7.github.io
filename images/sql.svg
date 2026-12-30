@@ -1,0 +1,30 @@
+<svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x2="1" y2=".9"><stop stop-color="#ddd8ff"/><stop offset="1" stop-color="#ab98f9"/></linearGradient>
+<linearGradient id="line" x2="0" y2="1"><stop stop-color="#9272ff" stop-opacity=".46"/><stop offset="1" stop-color="#9073ff" stop-opacity="0"/></linearGradient>
+<filter id="shadow" width="180%" height="220%" x="-40%" y="-60%"><feGaussianBlur stdDeviation="16"/></filter>
+<pattern width="24" height="24" patternUnits="userSpaceOnUse" id="dots"><circle cx="3" cy="3" r="1.4" fill="#fff" opacity=".55"/></pattern>
+</defs>
+<rect width="800" height="460" fill="url(#bg)"/><rect width="800" height="460" fill="url(#dots)"/>
+<g transform="rotate(-5 400 250)">
+<rect x="86" y="80" width="630" height="440" rx="20" fill="#543792" opacity=".32" filter="url(#shadow)"/>
+<rect x="86" y="66" width="630" height="440" rx="20" fill="#fff"/>
+<path d="M86 108h630M207 108v395" stroke="#e7e7f4" stroke-width="2"/>
+<circle cx="111" cy="88" r="6" fill="#fc8d82"/><circle cx="131" cy="88" r="6" fill="#ffc875"/><circle cx="151" cy="88" r="6" fill="#5dd3a1"/>
+<rect x="103" y="135" width="88" height="29" rx="6" fill="#edeaff"/>
+<g stroke-linecap="round" stroke-width="7"><path d="M118 150h51" stroke="#8256e8"/><path d="M118 190h42m-42 39h54m-54 39h42m-42 38h18" stroke="#e0e1ed"/></g>
+<text x="236" y="166" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#222444">Player retention</text>
+<g fill="#777995" font-size="15" font-family="Arial,sans-serif"><text x="236" y="204">Next-day returns by cohort</text><text x="602" y="159">Weekly</text></g>
+<path d="M665 151l5 5 5-5" stroke="#75738f" fill="none" stroke-width="2"/>
+<path d="M236 244h444m-444 60h444m-444 60h444m-444 60h444" stroke="#dedfeb" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M240 394C285 381 287 330 332 330S382 355 414 346 453 295 488 294 543 322 564 305 610 251 675 236V460H240Z" fill="url(#line)"/>
+<path d="M240 394C285 381 287 330 332 330S382 355 414 346 453 295 488 294 543 322 564 305 610 251 675 236" fill="none" stroke="#7753ed" stroke-width="7" stroke-linecap="round"/>
+<circle cx="488" cy="294" r="11" fill="#7654ef" stroke="white" stroke-width="5"/>
+</g>
+<g transform="translate(568 310) rotate(6)">
+ <rect y="12" width="166" height="116" rx="21" fill="#3b316f" opacity=".24" filter="url(#shadow)"/>
+ <rect width="166" height="116" rx="21" fill="#211d3f"/>
+ <g fill="none" stroke="#bfafff" stroke-width="4"><ellipse cx="41" cy="42" rx="21" ry="9"/><path d="M20 42v31a21 9 0 0042 0V42M20 57a21 9 0 0042 0"/></g>
+ <text x="76" y="69" font-weight="bold" font-family="Arial,sans-serif" font-size="32" fill="#fff">SQL</text>
+</g>
+</svg>

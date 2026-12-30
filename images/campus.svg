@@ -1,0 +1,43 @@
+<svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="g" x2=".93" y2="1"><stop stop-color="#adceff"/><stop offset="1" stop-color="#639aff"/></linearGradient>
+ <pattern id="blocks" width="275" height="220" patternUnits="userSpaceOnUse">
+  <path d="M0 10h275M13 0v220M216 0v220M97 10v121H12m85-65h119M13 194h202M93 156h123" stroke="#fff" stroke-width="10" fill="none"/>
+  <path fill="#c9e6d8" d="M23 22h63v96H23zM108 75h99v72h-99z"/>
+  <path fill="#d4dce8" d="M24 143h20v17H24zm86-121h89v33h-89zm-54 130h15v24H56zm172-123h37v84h-37z"/>
+ </pattern>
+ <clipPath id="screen"><rect x="230" y="53" height="698" width="340" rx="45"/></clipPath>
+ <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="19"/></filter>
+ <filter id="lite" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="800" height="460" fill="url(#g)"/>
+<g transform="rotate(-33 400 200) scale(1.6)" opacity=".24" fill="none" stroke="white">
+<path d="M-150 -130H30V54h69v325M-50 100h550M-50 190h666M-60 256h214v140M190-100v415M265-90v440M350-80v295l113 100M410-70V52h130M498-90v396" stroke-width="4"/>
+<path d="M42-90v109h165M120-20v328M-50 164h300M-50 118h585M369-60v230h100v230M290 350V49h179v-190M-80 266h270m200-200v281M20 244V136h44v320M250 276h293m-223-290h300" stroke-width="2"/>
+</g>
+<g transform="translate(0 1) rotate(-10 400 235)">
+ <rect x="215" y="65" width="376" height="760" rx="60" fill="#133778" opacity=".55" filter="url(#soft)"/>
+ <g stroke="#28374e" stroke-width="7" stroke-linecap="round"><path d="M212 161v24m0 29v43m0 18v44m376-108v69"/></g>
+ <rect x="214" y="37" height="730" width="372" rx="61" fill="#10131a" stroke="#596374" stroke-width="4"/>
+ <rect x="217" y="40" height="724" width="366" rx="58" fill="none" stroke="#a0a5ae" stroke-width="1.5"/>
+ <g clip-path="url(#screen)">
+  <rect x="230" y="53" height="698" width="340" fill="#edf1f6"/>
+  <rect x="90" y="10" height="780" width="580" fill="url(#blocks)" transform="rotate(-18 400 275)"/>
+  <path d="M236 258l320 202m-282 25 64-100 75-23 30-90 148-44" fill="none" stroke="white" stroke-width="17"/>
+  <path d="M267 499l71-114 75-23 30-90" fill="none" stroke="#2056fe" stroke-linejoin="round" stroke-width="9"/>
+  <circle cx="335" cy="389" r="30" fill="#125bff" opacity=".14"/><circle cx="335" cy="389" r="13" fill="#125bff" stroke="white" stroke-width="6"/>
+  <rect x="230" y="53" width="340" height="54" fill="white" opacity=".65"/>
+  <rect x="255" y="116" width="290" height="54" rx="27" fill="#496397" opacity=".18" filter="url(#lite)"/>
+  <rect x="255" y="112" width="290" height="54" rx="27" fill="white"/>
+  <circle cx="285" cy="137" r="8" stroke="#37455c" stroke-width="3" fill="none"/><path d="M291 143l8 8" stroke="#37455c" stroke-width="3"/>
+  <text x="313" y="146" fill="#1a2331" font-size="20" font-family="Arial,sans-serif" font-weight="bold">Central Library</text>
+  <text x="266" y="87" font-size="16" font-weight="bold" font-family="Arial,sans-serif">9:41</text>
+  <path d="M480 86v-3h3v3zm5 0v-6h3v6zm5 0v-9h3v9zm5 0v-12h3v12z"/>
+  <rect x="510" y="75" width="23" height="11" rx="3" stroke="black" stroke-width="1.5" fill="none"/><rect x="512" y="77" width="19" height="7" rx="2"/>
+  <rect x="351" y="63" height="29" width="98" rx="15" fill="#10131a"/>
+  <ellipse cx="443" cy="272" rx="22" ry="8" fill="#1856d2" opacity=".35" filter="url(#lite)"/>
+  <path d="M443 273q-38-40-38-59a38 38 0 0176 0q0 20-38 59z" fill="#235bf4" stroke="white" stroke-width="3.5"/>
+  <circle cx="443" cy="214" r="13" fill="white"/>
+ </g>
+</g>
+</svg>

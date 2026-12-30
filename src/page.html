@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-profile="{{id}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="{{imageURL}}">
+  <meta property="og:image:alt" content="{{alt}}">
+  <meta property="og:url" content="{{url}}">
+  <link rel="canonical" href="{{url}}">
+  <meta name="theme-color" content="#ffffff">
+  <title>{{title}}</title>
+  {{legacy}}
+  <link rel="icon" href="/images/vc.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/portfolio.js" defer></script>
+</head>
+<body class="{{pageClass}}">
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header id="header">
+    <div class="wrap nav-wrap">
+      <a class="wordmark" href="#overview" aria-label="Vikramaditya Chauhan home">VC<span>.</span></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#projects">Projects</a>
+        {{order}}
+      </nav>
+      <div class="nav-tools">
+        {{tools}}
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="overview" class="hero wrap" aria-labelledby="name">
+      <div class="intro">
+        <p class="status"><span></span>Available for internships</p>
+        <h1 id="name">Vikramaditya<br>Chauhan<span>.</span></h1>
+        {{specialty}}
+        <p id="bio">{{bio}}</p>
+        <div class="hero-links">
+          {{primary}}
+          <div class="socials">
+            <a href="https://github.com/vikramadityarana7" aria-label="Visit my GitHub profile" target="_blank" rel="noopener noreferrer" title="GitHub"><span data-icon="github"></span></a>
+            <a href="https://www.linkedin.com/in/vikramaditya00000/" aria-label="Visit my LinkedIn profile" target="_blank" rel="noopener noreferrer" title="LinkedIn"><span data-icon="linkedin"></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="art"><img src="/images/{{image}}" fetchpriority="high" width="1402" height="1122" alt="{{alt}}"></div>
+    </section>
+    <section id="projects" class="wrap work-section" aria-labelledby="work-title">
+      {{selector}}
+      <div class="section-head">
+        <h2 id="work-title">Selected projects</h2>
+        <div class="views" role="group" aria-label="Project layout">
+          <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="true" data-layout="grid"><span data-icon="grid"></span></button>
+          <button type="button" aria-label="List view" title="List view" aria-pressed="false" data-layout="list"><span data-icon="list"></span></button>
+        </div>
+      </div>
+      <div id="project-grid" class="project-grid">{{cards}}</div>
+    </section>
+    {{background}}
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="contact-row">
+        <div><h2>Let’s connect<span>.</span></h2><p>{{closing}}</p></div>
+        <div class="contact-options">{{contact}}</div>
+      </div>
+      <div class="foot-row"><span>© Vikramaditya Chauhan</span><a href="#overview">Back to top</a></div>
+    </div>
+  </footer>
+  <dialog id="contact" aria-labelledby="contact-title">
+    <button class="close icon-button" aria-label="Close contact details" data-close autofocus><span data-icon="close"></span></button>
+    <h2 id="contact-title">Get in touch<span>.</span></h2>
+    <p>Have an internship or a project in mind? Send me an email or connect on LinkedIn.</p>
+    <div class="contact-options">{{contact}}</div>
+  </dialog>
+  <dialog id="case-study" aria-labelledby="case-title">
+    <div class="dialog-controls"><span id="case-category"></span><button aria-label="Close project" class="close icon-button" data-close autofocus><span data-icon="close"></span></button></div>
+    <div id="case-content"></div>
+  </dialog>
+  <script id="cases" type="application/json">{{cases}}</script>
+  <noscript>Enable JavaScript for interactive project demonstrations. You can also email me at <a href="mailto:vikramadityarana7@gmail.com">vikramadityarana7@gmail.com</a>.</noscript>
+</body>
+</html>
